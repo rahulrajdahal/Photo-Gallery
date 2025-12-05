@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Photo Gallery</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.css"
+    />
+    <style>
+      .thumbnail img {
+        width: 350px;
+        height: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-inverse">
+      <div class="container">
+        <div class="navbar-header">
+          <a href="index.html" class="navbar-brand">Photo Gallery</a>
+        </div>
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="girls.html">Girls</a></li>
+          <li><a href="#animals">Animals</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="container">
+      <div class="page-header">
+        <h3>Photo Gallery</h3>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <a href="images/girls.jpg" data-lightbox="gallery" class="thumbnail">
+            <img src="images/girls.jpg" />
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="images/nyx.jpg" class="thumbnail" data-lightbox="gallery">
+            <img src="images/nyx.jpg" />
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a
+            href="images/invoker.png"
+            class="thumbnail"
+            data-lightbox="gallery"
+          >
+            <img src="images/invoker.png" />
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="images/tinker.jpg" class="thumbnail" data-lightbox="gallery">
+            <img src="images/tinker.jpg" />
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="images/sf.jpg" class="thumbnail" data-lightbox="gallery">
+            <img src="images/sf.jpg" />
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="images/arc.jpg" class="thumbnail" data-lightbox="gallery">
+            <img src="images/arc.jpg" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <footer class="navbar navbar-default navbar-fixed-bottom">
+      <div class="container">
+        <p class="text-center" style="padding: 10px">Copyright Reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
